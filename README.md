@@ -1,6 +1,6 @@
 <a href="https://aryan717317.github.io/My_portfilioweb/"><img src="./ridgeline.svg" width="100%" alt="Aryan Bharat Kumar — open my portfolio. The purple ridge charts 52 weeks of GitHub contributions." /></a>
 
-**[Portfolio ↗](https://aryan717317.github.io/My_portfilioweb/)** &nbsp; · &nbsp; **[Résumé (PDF)](https://aryan717317.github.io/My_portfilioweb/Aryan-Bharat-Kumar.pdf)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/aryan-bharat-kumar/) &nbsp; · &nbsp; [Email](mailto:ar22073yan@gmail.com) &nbsp; · &nbsp; [Repositories](https://github.com/Aryan717317?tab=repositories)
+**[Portfolio ↗](aryan-arc-m7.vercel.app)** &nbsp; · &nbsp; **[Résumé (PDF)](https://aryan717317.github.io/My_portfilioweb/Aryan-Bharat-Kumar.pdf)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/aryan-bharat-kumar/) &nbsp; · &nbsp; [Email](mailto:ar22073yan@gmail.com) &nbsp; · &nbsp; [Repositories](https://github.com/Aryan717317?tab=repositories)
 
 I’m Aryan, a software engineer from Dehradun. I build AI tools that let you trace an answer back to a sentence in a paper or a code change back to the test that failed.
 
